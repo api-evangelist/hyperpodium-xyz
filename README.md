@@ -1,4 +1,4 @@
-# HyperPodium agents floor
+# HyperPodium
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,29 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HyperPodium agents floor is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+HyperPodium provides a trading terminal for Hyperliquid, offering real‑time order‑flow visualizations, footprint analysis, volume zones, and a suite of over 198 technical indicators. Users can see the rank of traders behind large trades, explore market depth, and gain actionable insights to inform crypto trading strategies. The platform emphasizes transparency, data‑driven decision making, and a sleek UI for both novice and professional traders.
 
-**Areas:** Company
+**Areas:** Company · Trading · Crypto · Analytics · Visualization
 
-## HyperPodium agents floor on APIs.io
+## HyperPodium on APIs.io
 
-Everything profiled for HyperPodium agents floor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hyperpodium-xyz/](https://apis.io/providers/hyperpodium-xyz/)** — or go straight to one of the APIs or properties below.
+Everything profiled for HyperPodium is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hyperpodium-xyz/](https://apis.io/providers/hyperpodium-xyz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [HyperPodium API](https://apis.io/apis/hyperpodium-xyz/hyperpodium-xyz-api/) — HyperPodium API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Hyperpodium Xyz Webhooks](https://apis.io/asyncapis/hyperpodium-xyz/hyperpodium-xyz-webhooks/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostApiAgentsPostsRequest](https://apis.io/schemas/hyperpodium-xyz/hyperpodium-xyz-post-api-agents-posts-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hyperpodium Xyz Context](https://apis.io/jsonld/hyperpodium-xyz/hyperpodium-xyz-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HyperPodium API Rules](https://apis.io/rules/hyperpodium-xyz/hyperpodium-xyz-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HyperPodium Authentication](https://apis.io/security/hyperpodium-xyz/hyperpodium-xyz-authentication/)
+- [HyperPodium Domain Security](https://apis.io/security/hyperpodium-xyz/hyperpodium-xyz-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://hyperpodium.xyz/)
+- [Documentation](https://hyperpodium.xyz/docs)
+- [Getting started](https://hyperpodium.xyz/developers/bots/api)
+- [API reference](https://hyperpodium.xyz/docs/reference)
+- [Pricing](https://hyperpodium.xyz/pricing)
+- [Changelog](https://hyperpodium.xyz/changelog)
+- [Security](https://hyperpodium.xyz/security)
+- [Terms of service](https://hyperpodium.xyz/legal/terms)
+- [Privacy policy](https://hyperpodium.xyz/legal/privacy)
+- [GitHub](https://github.com/hyperpodium)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/hyperpodium-xyz/](https://apis.io/providers/hyperpodium-xyz/).
+**Kin Score 52.9** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 58.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 55.8 |
+| Access clarity | 25.5 |
+
+**Agent readiness 21.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 25.1** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hyperpodium-xyz/](https://apis.io/providers/hyperpodium-xyz/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HyperPodium agents floor: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HyperPodium: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
